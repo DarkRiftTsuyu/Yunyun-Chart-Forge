@@ -1,0 +1,40 @@
+# Build output
+bin/
+obj/
+dist/
+out/
+
+# IDE and OS
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+desktop.ini
+.claude/
+
+# Songs, exported packages and local project data. Copyrighted media never belongs in the repo.
+Audioslave - Like A Stone/
+Songs/
+*.mp3
+*.m4a
+*.flac
+*.wav
+*.ogg
+*.opus
+*.aac
+*.mp4
+*.mkv
+*.webm
+*.usdb
+*.zip
+*.db
+
+# Game files
+Yunyun_Syndrome*/
+*.dll
+*.unity3d
+
+# Development notes, kept local
+docs/
