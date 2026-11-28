@@ -96,8 +96,6 @@ dotnet build src/ChartForge.Lyrics -c Release
 
 Copy `src/ChartForge.Lyrics/bin/Release/netstandard2.1/ChartForge.Lyrics.dll` into the game's `BepInEx/plugins` folder and restart. (The build expects the game in the default Steam location; otherwise add `-p:GameDir="..."`.) Opacity, size and timing are in `BepInEx/config/ChartForge.Lyrics.cfg`. Delete the DLL to make it stop.
 
-⚠ This one is brand new and hasn't been proven in-game yet.
-
 ## ✦ What I can't do (yet… don't @ me)
 
 - No separating vocals out of a song, and no writing down lyrics by listening.
